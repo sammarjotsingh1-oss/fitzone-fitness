@@ -1,0 +1,181 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121212;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Navigation bar */
+
+nav {
+    background-color: #262626;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #43a047;
+}
+
+/* Headings and paragraphs */
+
+h1 {
+    color: #43a047;
+    text-align: center;
+    font-size: 36px;
+}
+
+h2 {
+    color: #43a047;
+    text-align: center;
+}
+
+p {
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Gym images */
+
+img {
+    display: block;
+    width: 80%;
+    max-width: 900px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 15px;
+    border: 3px solid #43a047;
+}
+
+/* Workout schedule table */
+
+table {
+    width: 90%;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background-color: #262626;
+}
+
+th, td {
+    border: 1px solid #43a047;
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #43a047;
+    color: white;
+}
+
+tr:hover {
+    background-color: #383838;
+}
+
+/* Membership form */
+
+form {
+    background-color: #262626;
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #43a047;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    background-color: #383838;
+    color: white;
+    border: 1px solid #777;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #43a047;
+}
+
+/* Join Now button */
+
+button {
+    background-color: #43a047;
+    color: white;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2e7d32;
+}
+
+/* Footer */
+
+footer {
+    background-color: #262626;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+/* Responsive design */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 10px;
+    }
+
+    img {
+        width: 100%;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    form {
+        width: 100%;
+        padding: 20px;
+    }
+}
